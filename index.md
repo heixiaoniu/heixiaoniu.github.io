@@ -20,10 +20,9 @@ If you are interested in any of my content, I'd love to chat and collaborate, pl
 ## Academic Background
 
 <!-- **<font color='red'>[Highlight]</font> I am looking for PhD to start in 2024 Fall. Contact me if you have any leads!** -->
-- **Sep 2024 - Present:** Tongji University (Intelligent Science and Technology)
-- **Sep 2021 - Jun 2024:** Beijing Institute of Technology (Computer Technology)
-- **Sep 2017 - Jun 2021:** Wuhan University of Technology (Software Engineering)
-
+- **Sep 2024 - Present:** Ph.D. Student in **Intelligent Science and Technology**, Tongji University, supervised by [**Prof. Yu Wang**](https://soai.sjtu.edu.cn/cn/facultydetails/zzjs/wangyu).
+- **Sep 2021 - Jun 2024:** MS Student in **Computer Technology**, Beijing Institute of Technology, supervised by [**Prof. Xian-Ling Mao**](https://cs.bit.edu.cn/szdw/jsml/bssds/6e14806577d145b886e02f7eb14157ba.htm)
+- **Sep 2017 - Jun 2021:** Undergrad Student in **Software Engineering**, Wuhan University of Technology, supervised by [**Prof. Huazhu Song**](http://csai.whut.edu.cn/szdw/jsml/202509/t20250919_1349724.shtml)
 <br>
 
 ---
