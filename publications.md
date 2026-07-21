@@ -3,6 +3,9 @@ layout: page
 permalink: /publications/index.html
 title: Publications
 ---
+## Preprint
+- [A Generalist Audio Foundation Model for Comprehensive Body Sound Auscultation ](https://arxiv.org/abs/2411.07547)<br>
+Pingjie Wang, Liudan Zhao, Zihan Zhao, **Miao He**, Xin Sun, Ya Zhang, Kun Sun, Yanfeng Wang, Yu Wang
 
 ## Conference Paper
 

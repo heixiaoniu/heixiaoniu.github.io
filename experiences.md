@@ -6,7 +6,12 @@ title: Experiences
 
 ## Research Experience
 
-- Oct 2023 - Present: **Visit at The Chinese University of Hong Kong, Shenzhen**<br>
+- Aug 2024 - Dec 2026: **Body-Sound Foundation Model Project: Heart Sound Abnormality Classification**<br>
+  Responsibilities: **Heart sound foundation model development and congenital heart disease screening**<br>
+  Under the guidance of Professor Yu Wang and Professor Ya Zhang, I collaborate with Xinhua Hospital on the development of a foundation model for body sound analysis. In the early stage of the project, I assisted senior team members with model training and manuscript preparation. Currently, I am primarily responsible for heart sound abnormality classification for congenital heart disease, coordinating with the hospital team and supporting the large-scale screening trial conducted in Qinghai.<br>
+  (Shanghai, China)<br>
+
+- Oct 2023 - Mar 2024: **Visit at The Chinese University of Hong Kong, Shenzhen**<br>
   Responsibilities: **Emotional text-to-speech**<br>
   Under the guidance of Professor Haizhou Li, I am conducting research on emotional speech synthesis using large speech models. This involves creating emotional conversational speech datasets and ultimately serving conversational text-to-speech systems.<br>
   (Shenzhen, China)<br>
