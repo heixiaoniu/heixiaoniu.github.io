@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="CF-Codec audio demo page" />
+    <title>CF-Codec</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23333'/%3E%3Cpath d='M15 34h6l4-14 7 28 7-27 5 13h5' fill='none' stroke='white' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="paper-header">
+        <h1>
+          CF-CODEC: COARSE-TO-FINE AFFECTIVE MODELING FOR
+          EMOTION-PRESERVING NEURAL SPEECH CODEC
+        </h1>
+        <div class="paper-meta" hidden>
+          <p class="authors">
+            Miao He<sup>1</sup>, Hui Li<sup>2</sup>, Pingjie Wang<sup>2</sup>,
+            Heyang Liu<sup>2</sup>, Yanfeng Wang<sup>2</sup>, Yu Wang<sup>2</sup>
+          </p>
+          <p class="affiliation">
+            <sup>1</sup> Tongji University, <sup>2</sup> Shanghai Jiao Tong University
+          </p>
+          <p class="paper-links">
+            <a href="#" aria-disabled="true">[Code]</a>
+            <a href="#" aria-disabled="true">[Paper]</a>
+          </p>
+        </div>
+      </header>
+
+      <hr />
+
+      <section>
+        <h2>Abstract</h2>
+        <p>
+          Neural speech codecs primarily optimize content preservation and acoustic
+          reconstruction, leaving affective cues vulnerable to compression.
+          Emotion-aware codecs have therefore emerged to model affective information
+          explicitly. However, existing methods remain largely focused on categorical
+          or global affective representations, leaving within-category affective
+          differences underexplored. To address this gap, we propose CF-Codec, a
+          coarse-to-fine neural speech codec with discrete emotion and continuous
+          valence-arousal-dominance (VAD) streams for coarse- and fine-grained
+          affective modeling, respectively. A gradient-reversal adversarial objective
+          encourages acoustic-affective separation. On MSP-Podcast, CF-Codec achieves
+          the highest speech emotion recognition (SER) macro-F1 of 94.83% among
+          evaluated codecs, exceeding the strongest baseline by 2.80 percentage
+          points. It also achieves the highest average SER-F1 across five
+          emotional-speech datasets not used during codec training. Ablations support
+          both affective streams and adversarial supervision, with larger gains in
+          medium- and high-score regions. Coding-capacity analysis indicates that
+          CF-Codec favors emotion preservation while maintaining competitive content
+          preservation.
+        </p>
+      </section>
+
+      <section>
+        <h2>Architecture</h2>
+        <figure>
+          <img
+            class="architecture"
+            src="assets/images/architecture.png"
+            alt="Architecture diagram for CF-Codec"
+          />
+          <figcaption>
+            Overview of the proposed CF-Codec architecture.
+          </figcaption>
+        </figure>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>Codec Reconstruction Samples</h2>
+        <p class="section-note">
+          Each dataset contains five emotional speech samples. Every sample compares
+          Original, CF-Codec, DAC (6 kbps), SAC, SAC (MSP), and FACodec.
+        </p>
+        <div id="sample-list"><p>Loading samples…</p></div>
+      </section>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

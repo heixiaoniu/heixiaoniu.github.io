@@ -1,0 +1,226 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: #222;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.page {
+  width: min(1000px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 52px 0 36px;
+}
+
+.paper-header {
+  text-align: center;
+}
+
+h1 {
+  margin: 0 auto 18px;
+  max-width: 960px;
+  font-size: clamp(1.7rem, 3.7vw, 2.45rem);
+  line-height: 1.28;
+}
+
+h2 {
+  margin: 0 0 18px;
+  font-size: 1.55rem;
+}
+
+h3 {
+  margin: 0 0 12px;
+  font-size: 1.35rem;
+}
+
+h4 {
+  margin: 0 0 4px;
+  font-size: 1rem;
+}
+
+p {
+  margin: 0 0 16px;
+}
+
+.authors {
+  margin-bottom: 8px;
+  color: #222;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.12rem;
+  font-style: italic;
+}
+
+.affiliation {
+  margin-bottom: 16px;
+  color: #222;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.04rem;
+  font-weight: 600;
+}
+
+.authors sup,
+.affiliation sup {
+  font-size: 0.7em;
+  line-height: 0;
+}
+
+.paper-links {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+a {
+  color: #1967b3;
+}
+
+a[aria-disabled="true"] {
+  color: #555;
+  cursor: default;
+  text-decoration: none;
+}
+
+hr {
+  height: 1px;
+  margin: 40px 0;
+  border: 0;
+  background: #d8d8d8;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+figure {
+  margin: 24px 0 0;
+  text-align: center;
+}
+
+.architecture {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+figcaption {
+  margin-top: 12px;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.section-note {
+  margin-bottom: 28px;
+  color: #555;
+}
+
+.dataset {
+  margin-bottom: 52px;
+}
+
+.dataset-title {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #bbb;
+}
+
+.dataset-title span {
+  color: #555;
+  font-size: 0.86rem;
+  font-weight: 400;
+}
+
+.sample {
+  margin: 24px 0 30px;
+}
+
+.sample-heading {
+  margin-bottom: 10px;
+}
+
+.emotion-label {
+  color: #555;
+  font-weight: 400;
+}
+
+.emotion-description {
+  margin: 0;
+  color: #666;
+  font-size: 0.88rem;
+}
+
+.audio-table {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  border-top: 1px solid #ccc;
+  border-left: 1px solid #ccc;
+}
+
+.audio-cell {
+  min-width: 0;
+  padding: 12px 10px;
+  border-right: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+  text-align: center;
+}
+
+.audio-cell strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.audio-cell audio {
+  display: block;
+  width: 100%;
+  height: 36px;
+}
+
+code {
+  padding: 2px 5px;
+  border-radius: 3px;
+  background: #f2f2f2;
+  font-size: 0.88em;
+}
+
+@media (max-width: 1000px) {
+  .audio-table {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .page {
+    width: min(100% - 24px, 1000px);
+    padding-top: 32px;
+  }
+
+  .audio-table {
+    grid-template-columns: 1fr;
+  }
+
+  .audio-cell {
+    display: grid;
+    grid-template-columns: 90px minmax(0, 1fr);
+    align-items: center;
+    gap: 10px;
+    text-align: left;
+  }
+
+  .audio-cell strong {
+    margin: 0;
+  }
+
+  .dataset-title {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0;
+  }
+}
