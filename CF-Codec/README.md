@@ -16,3 +16,5 @@ five utterances and six aligned versions:
 
 Sample emotion labels and descriptions are loaded from
 `assets/audio/audio_samples/emotion_labels.txt`.
+Keep the matching text in `assets/js/emotion-labels.js` in sync for direct
+`file://` previews.

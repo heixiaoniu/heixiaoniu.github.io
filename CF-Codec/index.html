@@ -84,8 +84,110 @@
         </p>
         <div id="sample-list"><p>Loading samples…</p></div>
       </section>
+
+      <hr />
+
+      <section aria-labelledby="within-class-vad">
+        <h2 id="within-class-vad">Within-Class Continuous Emotion</h2>
+        <p>
+          Across the 10 most frequent test classes, Full had the lowest RMSE on
+          all three dimensions for Neutral and Concerned, on valence for Sad,
+          and on dominance for Happy.
+        </p>
+        <div class="results-table-wrap">
+          <table class="results-table">
+            <caption>Mean RMSE across the 10 classes (unweighted)</caption>
+            <thead>
+              <tr><th scope="col">Model</th><th scope="col">Valence ↓</th><th scope="col">Arousal ↓</th><th scope="col">Dominance ↓</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Full</th><td>0.1478</td><td>0.0694</td><td>0.0529</td></tr>
+              <tr><th scope="row">w/o GRL</th><td>0.1393</td><td>0.0694</td><td>0.0504</td></tr>
+              <tr><th scope="row">w/o Emotion</th><td>0.1433</td><td>0.0789</td><td>0.0510</td></tr>
+              <tr><th scope="row">w/o VAD</th><td>0.1514</td><td>0.0727</td><td>0.0505</td></tr>
+              <tr><th scope="row">w/o Emotion + VAD</th><td>0.1657</td><td>0.0738</td><td>0.0592</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <details class="results-details">
+          <summary>Per-class VAD results</summary>
+          <div class="results-table-wrap" tabindex="0" role="region" aria-label="Valence RMSE ↓">
+            <table class="results-table">
+              <caption>Valence RMSE ↓</caption>
+              <thead>
+                <tr><th scope="col">Model</th><th scope="col">Neutral<br /><span class="class-size">n = 268</span></th><th scope="col">Concerned<br /><span class="class-size">n = 140</span></th><th scope="col">Happy<br /><span class="class-size">n = 128</span></th><th scope="col">Sad<br /><span class="class-size">n = 89</span></th><th scope="col">Angry<br /><span class="class-size">n = 64</span></th><th scope="col">Annoyed<br /><span class="class-size">n = 48</span></th><th scope="col">Frustrated<br /><span class="class-size">n = 46</span></th><th scope="col">Disappointed<br /><span class="class-size">n = 40</span></th><th scope="col">Amused<br /><span class="class-size">n = 37</span></th><th scope="col">Surprise<br /><span class="class-size">n = 37</span></th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Full</th><td><strong>0.0947</strong></td><td><strong>0.1153</strong></td><td>0.1772</td><td><strong>0.1290</strong></td><td>0.1682</td><td>0.1342</td><td>0.1104</td><td>0.2807</td><td><strong>0.1096</strong></td><td>0.1588</td></tr>
+                <tr><th scope="row">w/o GRL</th><td>0.1154</td><td>0.1339</td><td>0.1392</td><td>0.1523</td><td>0.1711</td><td><strong>0.1071</strong></td><td>0.1300</td><td>0.1806</td><td>0.1155</td><td>0.1477</td></tr>
+                <tr><th scope="row">w/o Emotion</th><td>0.1222</td><td>0.1478</td><td><strong>0.1128</strong></td><td>0.1477</td><td>0.1326</td><td>0.1365</td><td><strong>0.1032</strong></td><td>0.2073</td><td>0.1328</td><td>0.1898</td></tr>
+                <tr><th scope="row">w/o VAD</th><td>0.1209</td><td>0.1261</td><td>0.1732</td><td>0.1454</td><td><strong>0.1280</strong></td><td>0.1804</td><td>0.1152</td><td><strong>0.1553</strong></td><td>0.2410</td><td><strong>0.1289</strong></td></tr>
+                <tr><th scope="row">w/o Emotion + VAD</th><td>0.1203</td><td>0.1554</td><td>0.1390</td><td>0.1304</td><td>0.1690</td><td>0.1372</td><td>0.2202</td><td>0.1870</td><td>0.2082</td><td>0.1901</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="results-table-wrap" tabindex="0" role="region" aria-label="Arousal RMSE ↓">
+            <table class="results-table">
+              <caption>Arousal RMSE ↓</caption>
+              <thead>
+                <tr><th scope="col">Model</th><th scope="col">Neutral<br /><span class="class-size">n = 268</span></th><th scope="col">Concerned<br /><span class="class-size">n = 140</span></th><th scope="col">Happy<br /><span class="class-size">n = 128</span></th><th scope="col">Sad<br /><span class="class-size">n = 89</span></th><th scope="col">Angry<br /><span class="class-size">n = 64</span></th><th scope="col">Annoyed<br /><span class="class-size">n = 48</span></th><th scope="col">Frustrated<br /><span class="class-size">n = 46</span></th><th scope="col">Disappointed<br /><span class="class-size">n = 40</span></th><th scope="col">Amused<br /><span class="class-size">n = 37</span></th><th scope="col">Surprise<br /><span class="class-size">n = 37</span></th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Full</th><td><strong>0.0749</strong></td><td><strong>0.0606</strong></td><td>0.0831</td><td>0.0658</td><td><strong>0.0538</strong></td><td><strong>0.0630</strong></td><td>0.0625</td><td>0.0677</td><td>0.0771</td><td>0.0852</td></tr>
+                <tr><th scope="row">w/o GRL</th><td>0.0819</td><td>0.0637</td><td><strong>0.0733</strong></td><td>0.0633</td><td>0.0754</td><td>0.0704</td><td>0.0737</td><td>0.0730</td><td><strong>0.0578</strong></td><td><strong>0.0611</strong></td></tr>
+                <tr><th scope="row">w/o Emotion</th><td>0.0760</td><td>0.0647</td><td>0.0771</td><td><strong>0.0609</strong></td><td>0.0677</td><td>0.0747</td><td>0.0701</td><td>0.0820</td><td>0.1261</td><td>0.0898</td></tr>
+                <tr><th scope="row">w/o VAD</th><td>0.0878</td><td>0.0653</td><td>0.0799</td><td>0.0628</td><td>0.0637</td><td>0.0685</td><td>0.0794</td><td><strong>0.0502</strong></td><td>0.0825</td><td>0.0864</td></tr>
+                <tr><th scope="row">w/o Emotion + VAD</th><td>0.0844</td><td>0.0827</td><td>0.0832</td><td>0.0666</td><td>0.0689</td><td>0.0667</td><td><strong>0.0594</strong></td><td>0.0779</td><td>0.0827</td><td>0.0659</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="results-table-wrap" tabindex="0" role="region" aria-label="Dominance RMSE ↓">
+            <table class="results-table">
+              <caption>Dominance RMSE ↓</caption>
+              <thead>
+                <tr><th scope="col">Model</th><th scope="col">Neutral<br /><span class="class-size">n = 268</span></th><th scope="col">Concerned<br /><span class="class-size">n = 140</span></th><th scope="col">Happy<br /><span class="class-size">n = 128</span></th><th scope="col">Sad<br /><span class="class-size">n = 89</span></th><th scope="col">Angry<br /><span class="class-size">n = 64</span></th><th scope="col">Annoyed<br /><span class="class-size">n = 48</span></th><th scope="col">Frustrated<br /><span class="class-size">n = 46</span></th><th scope="col">Disappointed<br /><span class="class-size">n = 40</span></th><th scope="col">Amused<br /><span class="class-size">n = 37</span></th><th scope="col">Surprise<br /><span class="class-size">n = 37</span></th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Full</th><td><strong>0.0559</strong></td><td><strong>0.0409</strong></td><td><strong>0.0412</strong></td><td>0.0575</td><td>0.0522</td><td>0.0570</td><td>0.0657</td><td>0.0679</td><td><strong>0.0468</strong></td><td>0.0438</td></tr>
+                <tr><th scope="row">w/o GRL</th><td>0.0608</td><td>0.0465</td><td>0.0497</td><td>0.0484</td><td><strong>0.0359</strong></td><td>0.0578</td><td>0.0605</td><td>0.0535</td><td>0.0520</td><td><strong>0.0384</strong></td></tr>
+                <tr><th scope="row">w/o Emotion</th><td>0.0576</td><td>0.0449</td><td>0.0489</td><td><strong>0.0482</strong></td><td>0.0576</td><td>0.0486</td><td>0.0506</td><td>0.0611</td><td>0.0490</td><td>0.0438</td></tr>
+                <tr><th scope="row">w/o VAD</th><td>0.0613</td><td>0.0487</td><td>0.0443</td><td>0.0503</td><td>0.0568</td><td><strong>0.0475</strong></td><td><strong>0.0463</strong></td><td><strong>0.0433</strong></td><td>0.0586</td><td>0.0481</td></tr>
+                <tr><th scope="row">w/o Emotion + VAD</th><td>0.0650</td><td>0.0565</td><td>0.0462</td><td>0.0561</td><td>0.0601</td><td>0.0623</td><td>0.0638</td><td>0.0709</td><td>0.0605</td><td>0.0505</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+      </section>
+
+      <hr />
+
+      <section aria-labelledby="acoustic-probing">
+        <h2 id="acoustic-probing">Emotion Probing of Acoustic Features</h2>
+        <p>
+          MLP probes used the same data splits and training settings (batch size
+          512, 10 epochs). Compared with w/o GRL, Full yielded lower Macro-F1
+          and UAR and higher mean VAD RMSE, indicating that GRL suppresses
+          recoverable emotion information in the acoustic branch.
+        </p>
+        <div class="results-table-wrap" tabindex="0" role="region" aria-label="Acoustic probing results">
+          <table class="results-table">
+            <caption>Classification and VAD regression</caption>
+            <thead>
+              <tr><th scope="col">Model</th><th scope="col">Macro-F1 ↓</th><th scope="col">UAR ↓</th><th scope="col">V RMSE ↑</th><th scope="col">A RMSE ↑</th><th scope="col">D RMSE ↑</th><th scope="col">Mean RMSE ↑</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Full</th><td><strong>13.80%</strong></td><td><strong>14.50%</strong></td><td>0.8542</td><td><strong>0.7529</strong></td><td><strong>0.7140</strong></td><td><strong>0.7737</strong></td></tr>
+              <tr><th scope="row">w/o GRL</th><td>17.56%</td><td>17.73%</td><td>0.8487</td><td>0.7474</td><td>0.6991</td><td>0.7650</td></tr>
+              <tr><th scope="row">w/o Emotion</th><td>14.26%</td><td>15.07%</td><td><strong>0.8570</strong></td><td>0.7436</td><td>0.7034</td><td>0.7680</td></tr>
+              <tr><th scope="row">w/o VAD</th><td>14.75%</td><td>14.78%</td><td>0.8510</td><td>0.7429</td><td>0.7032</td><td>0.7657</td></tr>
+              <tr><th scope="row">w/o Emotion + VAD</th><td>15.61%</td><td>16.45%</td><td>0.8535</td><td>0.7409</td><td>0.6991</td><td>0.7645</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
     </main>
 
+    <script src="assets/js/emotion-labels.js"></script>
     <script src="assets/js/app.js"></script>
   </body>
 </html>

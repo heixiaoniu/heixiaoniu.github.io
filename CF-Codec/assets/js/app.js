@@ -88,12 +88,17 @@ function renderDataset(dataset, samples) {
     </section>`;
 }
 
+async function readLabels() {
+  if (window.location.protocol === "file:") return localEmotionLabels;
+
+  const response = await fetch(labelsFile);
+  if (!response.ok) throw new Error(`Unable to load ${labelsFile}`);
+  return response.text();
+}
+
 async function loadSamples() {
   try {
-    const response = await fetch(labelsFile);
-    if (!response.ok) throw new Error(`Unable to load ${labelsFile}`);
-
-    const rows = (await response.text())
+    const rows = (await readLabels())
       .trim()
       .split(/\r?\n/)
       .slice(1)
